@@ -1,0 +1,9 @@
+<p>Find me in app/views/users/index.html.erb</p>
+
+<h1>lab1 for users </h1>
+
+<ul>
+  <% @users.each do |user| %>
+    <li><%= user[:name] %> - <%= user[:email] %></li>
+  <% end %>
+</ul>
